@@ -2,12 +2,15 @@
 Exploratory Data Analysis of a Netflix Dataset using Python
 
 🎬 Netflix Content Analysis
+
 📌 Project Overview
+
 This project performs an Exploratory Data Analysis (EDA) on a Netflix titles dataset containing movies and TV shows available on the platform.
 The analysis focuses on understanding the composition of Netflix's content library, including content type, release years, countries of production, ratings, genres, content additions over time, and frequently appearing actors.
 The project also includes data cleaning and preprocessing, particularly handling missing values and removing duplicate records.
 
 🎯 Objectives
+
 The main objectives of this analysis are to:
 - Explore the structure and characteristics of the Netflix dataset
 - Identify and handle missing values
@@ -21,9 +24,11 @@ The main objectives of this analysis are to:
 - Identify the most frequently appearing actors
 
 📂 Dataset
+
 The dataset contains 8,807 records and 12 columns.
 
 🔍 Key Insights
+
 The analysis produced the following key findings:
 - Movies dominate the Netflix catalog, with 6,131 movies compared with 2,676 TV shows.
 - The dataset contains content released between 1925 and 2021.
@@ -34,6 +39,7 @@ The analysis produced the following key findings:
 - Anupam Kher appears in the highest number of titles among the actors analyzed.
 
 📈 Visualizations
+
 The project includes visualizations for:
 - Movies vs TV Shows
 - Top Release Years
@@ -45,6 +51,7 @@ The project includes visualizations for:
 All visualizations were created using Matplotlib and Seaborn.
 
 💡 Conclusion
+
 This exploratory analysis provides an overview of Netflix's content library and highlights important patterns in its catalog.
 The dataset shows a clear dominance of Movies over TV Shows, with the United States being the largest contributor of content. The analysis also shows that TV-MA is the most common rating and that genres such as Drama, International Movies, and Comedies are highly represented.
 The analysis of content addition dates further indicates that Netflix's catalog expanded significantly during the more recent years covered by the dataset. The actor analysis also highlights Anupam Kher as the most frequently appearing actor in the dataset.
