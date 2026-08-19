@@ -48,6 +48,7 @@ The project includes visualizations for:
 - Top Genres
 - Content Added by Year
 - Top 10 Actors
+
 All visualizations were created using Matplotlib and Seaborn.
 
 💡 Conclusion
