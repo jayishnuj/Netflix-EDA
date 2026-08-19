@@ -2,11 +2,9 @@
 Exploratory Data Analysis of a Netflix Dataset using Python
 
 🎬 Netflix Content Analysis
-
 📌 Project Overview
 This project performs an Exploratory Data Analysis (EDA) on a Netflix titles dataset containing movies and TV shows available on the platform.
 The analysis focuses on understanding the composition of Netflix's content library, including content type, release years, countries of production, ratings, genres, content additions over time, and frequently appearing actors.
-
 The project also includes data cleaning and preprocessing, particularly handling missing values and removing duplicate records.
 
 🎯 Objectives
@@ -21,7 +19,6 @@ The main objectives of this analysis are to:
 - Identify the most common genres
 - Analyze how much content was added to Netflix over the years
 - Identify the most frequently appearing actors
-
 
 📂 Dataset
 The dataset contains 8,807 records and 12 columns.
